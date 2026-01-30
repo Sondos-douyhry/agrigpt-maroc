@@ -1,0 +1,62 @@
+{
+  "04856dcb3e8f4b93820ce65824d34364": {
+    "id": "04856dcb3e8f4b93820ce65824d34364",
+    "filename": "b297d066c60140bf8d2f31ece2de0549_🌾_سلام.pdf",
+    "path": "C:\\Users\\HP\\agrigpt-maroc\\data\\docs\\b297d066c60140bf8d2f31ece2de0549_🌾_سلام.pdf",
+    "uploaded_by": "admin",
+    "source": "",
+    "description": "",
+    "uploaded_at": "2025-12-27T17:20:57.938339",
+    "status": "error",
+    "last_indexed_at": null,
+    "last_error": "module 'src.ingestion' has no attribute 'reindex_document'"
+  },
+  "19594574ba744daf9fe8ca6d99574977": {
+    "id": "19594574ba744daf9fe8ca6d99574977",
+    "filename": "8be43468008542f894216f37a8fc6478_🌾_سلام.pdf",
+    "path": "C:\\Users\\HP\\agrigpt-maroc\\data\\docs\\8be43468008542f894216f37a8fc6478_🌾_سلام.pdf",
+    "uploaded_by": "admin",
+    "source": "",
+    "description": "",
+    "uploaded_at": "2025-12-27T17:21:02.016497",
+    "status": "error",
+    "last_indexed_at": null,
+    "last_error": "module 'src.ingestion' has no attribute 'reindex_document'"
+  },
+  "02257a6a72264eadb58b29d6a833d382": {
+    "id": "02257a6a72264eadb58b29d6a833d382",
+    "filename": "918283e7774149de9735f9fcf4422da4_🌾_سلام.pdf",
+    "path": "C:\\Users\\HP\\agrigpt-maroc\\data\\docs\\918283e7774149de9735f9fcf4422da4_🌾_سلام.pdf",
+    "uploaded_by": "admin",
+    "source": "",
+    "description": "",
+    "uploaded_at": "2025-12-27T17:21:05.210876",
+    "status": "error",
+    "last_indexed_at": null,
+    "last_error": "module 'src.ingestion' has no attribute 'reindex_document'"
+  },
+  "9af2c915d9594712b8a496c597a1e5be": {
+    "id": "9af2c915d9594712b8a496c597a1e5be",
+    "filename": "82876a6636fb44bf97a1a6c560f4e440_🌾_سلام.pdf",
+    "path": "C:\\Users\\HP\\agrigpt-maroc\\data\\docs\\82876a6636fb44bf97a1a6c560f4e440_🌾_سلام.pdf",
+    "uploaded_by": "admin",
+    "source": "",
+    "description": "",
+    "uploaded_at": "2025-12-27T19:19:20.013314",
+    "status": "uploaded",
+    "last_indexed_at": null,
+    "last_error": null
+  },
+  "08360ab212514e059a905513f4d844bd": {
+    "id": "08360ab212514e059a905513f4d844bd",
+    "filename": "b16f78620fa34334ace3632e41221df1_ca4305ar.pdf",
+    "path": "C:\\Users\\HP\\agrigpt-maroc\\data\\docs\\b16f78620fa34334ace3632e41221df1_ca4305ar.pdf",
+    "uploaded_by": "admin",
+    "source": "",
+    "description": "",
+    "uploaded_at": "2025-12-27T19:29:46.493483",
+    "status": "uploaded",
+    "last_indexed_at": null,
+    "last_error": null
+  }
+}

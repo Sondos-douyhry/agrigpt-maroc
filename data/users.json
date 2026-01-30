@@ -1,0 +1,36 @@
+{
+  "admin": {
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "role": "admin",
+    "name": "Administrateur",
+    "email": "admin@agrigpt.ma",
+    "created_at": "2025-12-26T22:30:57.196425",
+    "region": "National",
+    "cultures": []
+  },
+  "agriculteur": {
+    "password": "b3f5e3a8d64559964a63c3ddc33d00bcc19cb820193ebafddd0123ded5c02071",
+    "role": "user",
+    "name": "Agriculteur Test",
+    "email": "test@agrigpt.ma",
+    "created_at": "2025-12-26T22:30:57.196425",
+    "region": "Souss-Massa",
+    "cultures": [
+      "Tomate",
+      "Olivier"
+    ]
+  },
+  "sondos": {
+    "password": "52499e871dcd88fe79a3b7241e7d40d56384ff270187788792dc5765bc579a26",
+    "role": "user",
+    "name": "sondos",
+    "email": "sondos@agrigpt.ma",
+    "created_at": "2025-12-26T22:32:29.244269",
+    "region": "Souss-Massa",
+    "cultures": [
+      "Blé",
+      "Poivron",
+      "Pastèque"
+    ]
+  }
+}

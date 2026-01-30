@@ -1,0 +1,29 @@
+# Environnements Python
+.Python
+.venv/
+env/
+venv/
+*.egg-info/
+dist/
+build/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Données
+data/raw/*.pdf
+data/vectorstore/
+data/processed/
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

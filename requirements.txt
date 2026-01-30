@@ -1,0 +1,32 @@
+# === LangChain Core (versions mises à jour) ===
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-core==0.3.28
+
+# Nouvelles dépendances optimisées
+langchain-huggingface==0.1.2
+langchain-ollama==0.2.1
+
+# === Vector Store & Embeddings ===
+faiss-cpu>=1.8.0
+sentence-transformers==3.3.1
+
+# === PDF Processing ===
+pypdf==3.17.4
+pdfplumber==0.10.3
+
+# === API (optionnel) ===
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# === Frontend ===
+streamlit==1.30.0
+
+# === Utilities ===
+python-dotenv==1.0.0
+requests==2.31.0
+pandas==2.1.4
+
+# === LLM ===
+ollama>=0.3.0
